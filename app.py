@@ -12,8 +12,27 @@ st.set_page_config(
 )
 
 # Styling
-st.title("🎓 AI Career Recommendation System")
-st.write("Discover career options based on your interests, subjects and skills.")
+# Professional styling
+
+st.markdown("""
+
+\<style> .stApp {     background: linear-gradient(135deg, #071426, #102746);     color: white; } h1, h2, h3 {     color: #ffffff !important; } .stButton > button {     background: linear-gradient(90deg, #2563eb, #06b6d4);     color: white;     border-radius: 12px;     border: none;     font-weight: bold;     padding: 12px 25px; } \</style>
+
+""", unsafe_allow_html=True)
+
+st.title("🎓 AI Career Advisor")
+st.caption("DISCOVER YOUR FUTURE • POWERED BY AI")
+
+st.markdown("""
+
+### Welcome, Future Professional! 👋
+
+Explore career possibilities based on your interests, favourite
+subjects and personal skills.
+
+Our AI combines Natural Language Processing and Machine Learning
+to recommend career paths that may suit you.
+""")
 
 st.divider()
 
