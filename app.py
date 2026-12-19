@@ -13,13 +13,31 @@ st.set_page_config(
 
 # Styling
 # Professional styling
+# Professional styling
+st.markdown(
+    """
+    <style>
+    .stApp {
+        background: linear-gradient(135deg, #071426, #102746);
+        color: white;
+    }
 
-st.markdown("""
+    h1, h2, h3 {
+        color: #ffffff !important;
+    }
 
-\<style> .stApp {     background: linear-gradient(135deg, #071426, #102746);     color: white; } h1, h2, h3 {     color: #ffffff !important; } .stButton > button {     background: linear-gradient(90deg, #2563eb, #06b6d4);     color: white;     border-radius: 12px;     border: none;     font-weight: bold;     padding: 12px 25px; } \</style>
-
-""", unsafe_allow_html=True)
-
+    .stButton > button {
+        background: linear-gradient(90deg, #2563eb, #06b6d4);
+        color: white;
+        border-radius: 12px;
+        border: none;
+        font-weight: bold;
+        padding: 12px 25px;
+    }
+    </style>
+    """,
+    unsafe_allow_html=True
+)
 st.title("🎓 AI Career Advisor")
 st.caption("DISCOVER YOUR FUTURE • POWERED BY AI")
 
