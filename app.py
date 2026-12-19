@@ -39,7 +39,7 @@ st.markdown(
     unsafe_allow_html=True
 )
 st.title("🎓 AI Career Advisor")
-st.markdown("**Developed by:** Pranav, Sidharth & Milan")
+st.markdown("**Developed by:** Pranav (Class XII-A2)")
 st.markdown(""
 ### Welcome, Future Professional! 👋
 
