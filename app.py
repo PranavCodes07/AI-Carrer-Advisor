@@ -48,7 +48,7 @@ subjects and personal skills.
 
 Our AI combines Natural Language Processing and Machine Learning
 to recommend career paths that may suit you.
-""")
+"")
 
 st.divider()
 
