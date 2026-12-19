@@ -40,15 +40,11 @@ st.markdown(
 )
 st.title("🎓 AI Career Advisor")
 st.markdown("**Developed by:** Pranav (Class XII-A2)")
-st.markdown(""
-### Welcome, Future Professional! 👋
+st.markdown("### Welcome, Future Professional! 👋")
 
-Explore career possibilities based on your interests, favourite
-subjects and personal skills.
+st.markdown("Explore career possibilities based on your interests, favourite subjects and personal skills.")
 
-Our AI combines Natural Language Processing and Machine Learning
-to recommend career paths that may suit you.
-"")
+st.markdown("Our AI combines Natural Language Processing and Machine Learning to recommend career paths that may suit you.")
 
 st.divider()
 
