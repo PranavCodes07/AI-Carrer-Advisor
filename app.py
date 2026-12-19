@@ -40,7 +40,7 @@ st.markdown(
 )
 st.title("🎓 AI Career Advisor")
 st.markdown("**Developed by:** Pranav, Sidharth & Milan")
-
+st.markdown(""
 ### Welcome, Future Professional! 👋
 
 Explore career possibilities based on your interests, favourite
